@@ -2875,3 +2875,14 @@ button:focus-visible {
     margin: 0 0.35rem 0 0;
     vertical-align: baseline;
 }
+
+.demo-btn {
+    margin-top: 1.25rem;
+    background: var(--gradient-primary) !important;
+    color: white !important;
+    box-shadow: var(--shadow-md) !important;
+}
+.demo-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg) !important;
+}
