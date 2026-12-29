@@ -2825,3 +2825,33 @@ button:focus-visible {
     }
 }
 
+
+.research-certificate {
+    display: block;
+    margin-top: 1.5rem;
+    max-width: 460px;
+    text-decoration: none;
+    color: var(--primary-blue);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+.research-certificate img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    box-shadow: var(--shadow-md);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.research-certificate:hover img {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+.research-certificate span {
+    display: block;
+    margin-top: 0.5rem;
+}
+@media (max-width: 600px) {
+    .research-certificate { margin-left: auto; margin-right: auto; }
+}
