@@ -2855,3 +2855,23 @@ button:focus-visible {
 @media (max-width: 600px) {
     .research-certificate { margin-left: auto; margin-right: auto; }
 }
+
+/* Certificate: use the full available width */
+.research-certificate {
+    max-width: 100%;
+    width: 100%;
+}
+#certifications .research-certificate {
+    max-width: 1000px;
+    margin: 1.5rem auto 0;
+    text-align: center;
+}
+#certifications .research-certificate span {
+    text-align: center;
+}
+.research-certificate span i {
+    display: inline;
+    font-size: 1em;
+    margin: 0 0.35rem 0 0;
+    vertical-align: baseline;
+}
